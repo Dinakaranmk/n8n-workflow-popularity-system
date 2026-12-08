@@ -6,7 +6,7 @@
     "url": "https://community.n8n.io/t/welcome-to-the-n8n-community/7",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 22359,
+      "views": 22390,
       "likes": 141,
       "replies": 0,
       "unique_contributors": 0,
@@ -14,45 +14,45 @@
     }
   },
   {
-    "workflow": "Cloud telephony vs. VoIP vs. SIP trunking: which one does a small business actually need?",
+    "workflow": "The 10-minute drill I run on a client's n8n after every restart",
     "platform": "Forum",
-    "source_id": 334306,
-    "url": "https://community.n8n.io/t/cloud-telephony-vs-voip-vs-sip-trunking-which-one-does-a-small-business-actually-need/334306",
+    "source_id": 334385,
+    "url": "https://community.n8n.io/t/the-10-minute-drill-i-run-on-a-clients-n8n-after-every-restart/334385",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 2,
+      "views": 30,
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "unique_contributors": 0,
-      "engagement_score": 0
+      "engagement_score": 1
     }
   },
   {
-    "workflow": "Monday admin digest in n8n (Gmail + Calendar + Sheets): the setup snags we hit on n8n 2.x",
+    "workflow": "One-condition approval rules ask too often or not enough. Combine the conditions",
     "platform": "Forum",
-    "source_id": 334122,
-    "url": "https://community.n8n.io/t/monday-admin-digest-in-n8n-gmail-calendar-sheets-the-setup-snags-we-hit-on-n8n-2-x/334122",
+    "source_id": 334443,
+    "url": "https://community.n8n.io/t/one-condition-approval-rules-ask-too-often-or-not-enough-combine-the-conditions/334443",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 13,
+      "views": 20,
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "unique_contributors": 0,
-      "engagement_score": 0
+      "engagement_score": 1
     }
   },
   {
-    "workflow": "Giving an AI agent the keys to a real online shop: what it may do, and what it never can",
+    "workflow": "Your Approve link can be clicked by something that isn't a person",
     "platform": "Forum",
-    "source_id": 333764,
-    "url": "https://community.n8n.io/t/giving-an-ai-agent-the-keys-to-a-real-online-shop-what-it-may-do-and-what-it-never-can/333764",
+    "source_id": 334194,
+    "url": "https://community.n8n.io/t/your-approve-link-can-be-clicked-by-something-that-isnt-a-person/334194",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 23,
+      "views": 15,
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "unique_contributors": 0,
-      "engagement_score": 0
+      "engagement_score": 1
     }
   },
   {
@@ -62,161 +62,35 @@
     "url": "https://community.n8n.io/t/your-workflow-got-it-wrong-in-front-of-a-client-what-did-you-say-to-them-and-what-changed-afterwards/333275",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 138,
-      "likes": 10,
-      "replies": 14,
+      "views": 175,
+      "likes": 11,
+      "replies": 19,
       "unique_contributors": 0,
-      "engagement_score": 24
+      "engagement_score": 30
     }
   },
   {
-    "workflow": "How to avoid loops with returning webhooks?",
+    "workflow": "How do you detect silent failures in successful n8n workflows?",
     "platform": "Forum",
-    "source_id": 333691,
-    "url": "https://community.n8n.io/t/how-to-avoid-loops-with-returning-webhooks/333691",
+    "source_id": 334140,
+    "url": "https://community.n8n.io/t/how-do-you-detect-silent-failures-in-successful-n8n-workflows/334140",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 147,
-      "likes": 0,
-      "replies": 10,
-      "unique_contributors": 0,
-      "engagement_score": 10
-    }
-  },
-  {
-    "workflow": "What n8n 2.49.9 actually sends to an Error Workflow when a credential dies (I measured it, 3 things that surprised me)",
-    "platform": "Forum",
-    "source_id": 333693,
-    "url": "https://community.n8n.io/t/what-n8n-2-49-9-actually-sends-to-an-error-workflow-when-a-credential-dies-i-measured-it-3-things-that-surprised-me/333693",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 22,
+      "views": 56,
       "likes": 1,
-      "replies": 1,
-      "unique_contributors": 0,
-      "engagement_score": 2
-    }
-  },
-  {
-    "workflow": "How do you catch webhook triggers that never fired?",
-    "platform": "Forum",
-    "source_id": 334203,
-    "url": "https://community.n8n.io/t/how-do-you-catch-webhook-triggers-that-never-fired/334203",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 19,
-      "likes": 0,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 0
-    }
-  },
-  {
-    "workflow": "Agent Cross session memory embedding limited by OpenAI",
-    "platform": "Forum",
-    "source_id": 332912,
-    "url": "https://community.n8n.io/t/agent-cross-session-memory-embedding-limited-by-openai/332912",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 28,
-      "likes": 1,
-      "replies": 1,
-      "unique_contributors": 0,
-      "engagement_score": 2
-    }
-  },
-  {
-    "workflow": "Unable to register for n8n Cloud – activation email not received",
-    "platform": "Forum",
-    "source_id": 334282,
-    "url": "https://community.n8n.io/t/unable-to-register-for-n8n-cloud-activation-email-not-received/334282",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 11,
-      "likes": 1,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 1
-    }
-  },
-  {
-    "workflow": "Gray overlay appearing in JavaScript Code nodes",
-    "platform": "Forum",
-    "source_id": 334280,
-    "url": "https://community.n8n.io/t/gray-overlay-appearing-in-javascript-code-nodes/334280",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 10,
-      "likes": 0,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 0
-    }
-  },
-  {
-    "workflow": "WhatsApp AI Agent – Repeated Messages and Human Handoff Problem",
-    "platform": "Forum",
-    "source_id": 334278,
-    "url": "https://community.n8n.io/t/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem/334278",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 0
-    }
-  },
-  {
-    "workflow": "N8n assistant burning thousands of tokens",
-    "platform": "Forum",
-    "source_id": 332753,
-    "url": "https://community.n8n.io/t/n8n-assistant-burning-thousands-of-tokens/332753",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 143,
-      "likes": 4,
-      "replies": 4,
-      "unique_contributors": 0,
-      "engagement_score": 8
-    }
-  },
-  {
-    "workflow": "Which is the best automation for my health and wellness business?",
-    "platform": "Forum",
-    "source_id": 332689,
-    "url": "https://community.n8n.io/t/which-is-the-best-automation-for-my-health-and-wellness-business/332689",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 92,
-      "likes": 2,
-      "replies": 1,
+      "replies": 2,
       "unique_contributors": 0,
       "engagement_score": 3
     }
   },
   {
-    "workflow": "Turn \"Workflow X failed\" into an alert someone can act on",
+    "workflow": "Duplicate order webhooks in n8n and a runnable retry and replay demo",
     "platform": "Forum",
-    "source_id": 331325,
-    "url": "https://community.n8n.io/t/turn-workflow-x-failed-into-an-alert-someone-can-act-on/331325",
+    "source_id": 334341,
+    "url": "https://community.n8n.io/t/duplicate-order-webhooks-in-n8n-and-a-runnable-retry-and-replay-demo/334341",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 42,
-      "likes": 2,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 2
-    }
-  },
-  {
-    "workflow": "Free n8n Workflows: Parse Spanish Norma 43 / camt.053 + Deterministic Invoice Reconciliation + VeriFactu SHA-256 & SEPA QR",
-    "platform": "Forum",
-    "source_id": 334269,
-    "url": "https://community.n8n.io/t/free-n8n-workflows-parse-spanish-norma-43-camt-053-deterministic-invoice-reconciliation-verifactu-sha-256-sepa-qr/334269",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 6,
+      "views": 28,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -224,27 +98,27 @@
     }
   },
   {
-    "workflow": "Can n8n detect WhatsApp online status through webhooks?",
+    "workflow": "Free template: catch n8n runs that are green but wrong (zero rows, sudden drops, lost items)",
     "platform": "Forum",
-    "source_id": 333118,
-    "url": "https://community.n8n.io/t/can-n8n-detect-whatsapp-online-status-through-webhooks/333118",
+    "source_id": 334318,
+    "url": "https://community.n8n.io/t/free-template-catch-n8n-runs-that-are-green-but-wrong-zero-rows-sudden-drops-lost-items/334318",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 80,
-      "likes": 1,
+      "views": 25,
+      "likes": 0,
       "replies": 1,
       "unique_contributors": 0,
-      "engagement_score": 2
+      "engagement_score": 1
     }
   },
   {
-    "workflow": "4 open-source n8n templates for YouTube transcripts, Meta Ad Library, TikTok & Instagram (no proxies/browsers)",
+    "workflow": "A WhatsApp auto-responder for a small business in n8n: the parts that actually matter",
     "platform": "Forum",
-    "source_id": 334266,
-    "url": "https://community.n8n.io/t/4-open-source-n8n-templates-for-youtube-transcripts-meta-ad-library-tiktok-instagram-no-proxies-browsers/334266",
+    "source_id": 334125,
+    "url": "https://community.n8n.io/t/a-whatsapp-auto-responder-for-a-small-business-in-n8n-the-parts-that-actually-matter/334125",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 6,
+      "views": 18,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -252,17 +126,73 @@
     }
   },
   {
-    "workflow": "Developing a workflow to automate repetitive tasks in XLS formats",
+    "workflow": "I built an AI engineer for my n8n workflows. It retried a failure tonight, then offered to stop it happening again",
     "platform": "Forum",
-    "source_id": 331907,
-    "url": "https://community.n8n.io/t/developing-a-workflow-to-automate-repetitive-tasks-in-xls-formats/331907",
+    "source_id": 332786,
+    "url": "https://community.n8n.io/t/i-built-an-ai-engineer-for-my-n8n-workflows-it-retried-a-failure-tonight-then-offered-to-stop-it-happening-again/332786",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 37,
+      "views": 126,
+      "likes": 6,
+      "replies": 9,
+      "unique_contributors": 0,
+      "engagement_score": 15
+    }
+  },
+  {
+    "workflow": "The five questions I ask before I quote a client's automation",
+    "platform": "Forum",
+    "source_id": 334373,
+    "url": "https://community.n8n.io/t/the-five-questions-i-ask-before-i-quote-a-clients-automation/334373",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 21,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
       "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "Auditing workflows before the Jan/Feb 2027 OpenAI model shutdowns (gpt-4o, gpt-4.1, whisper-1): how are you handling it?",
+    "platform": "Forum",
+    "source_id": 334469,
+    "url": "https://community.n8n.io/t/auditing-workflows-before-the-jan-feb-2027-openai-model-shutdowns-gpt-4o-gpt-4-1-whisper-1-how-are-you-handling-it/334469",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 45,
+      "likes": 1,
+      "replies": 3,
+      "unique_contributors": 0,
+      "engagement_score": 4
+    }
+  },
+  {
+    "workflow": "One message when a credential dies, instead of fifty failed runs (looking for 3 testers)",
+    "platform": "Forum",
+    "source_id": 334335,
+    "url": "https://community.n8n.io/t/one-message-when-a-credential-dies-instead-of-fifty-failed-runs-looking-for-3-testers/334335",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 46,
+      "likes": 3,
+      "replies": 2,
+      "unique_contributors": 0,
+      "engagement_score": 5
+    }
+  },
+  {
+    "workflow": "WhatsApp AI agent in production: how do you handle rapid messages, memory and human handoff?",
+    "platform": "Forum",
+    "source_id": 334331,
+    "url": "https://community.n8n.io/t/whatsapp-ai-agent-in-production-how-do-you-handle-rapid-messages-memory-and-human-handoff/334331",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 131,
+      "likes": 21,
+      "replies": 8,
+      "unique_contributors": 0,
+      "engagement_score": 29
     }
   },
   {
@@ -272,7 +202,7 @@
     "url": "https://community.n8n.io/t/self-hosted-on-n8n-1-x-with-npm-or-queue-mode-upgrade-path-before-dec-31-step-by-step/334261",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 4,
+      "views": 21,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -280,13 +210,13 @@
     }
   },
   {
-    "workflow": "YouTube to LinkedIn, X Thread & Notion Newsletter Engine (Modern LangChain + Code v2 280-char Guardrail + Free JSON)",
+    "workflow": "Cloud telephony vs. VoIP vs. SIP trunking: which one does a small business actually need?",
     "platform": "Forum",
-    "source_id": 334259,
-    "url": "https://community.n8n.io/t/youtube-to-linkedin-x-thread-notion-newsletter-engine-modern-langchain-code-v2-280-char-guardrail-free-json/334259",
+    "source_id": 334306,
+    "url": "https://community.n8n.io/t/cloud-telephony-vs-voip-vs-sip-trunking-which-one-does-a-small-business-actually-need/334306",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 7,
+      "views": 22,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -294,13 +224,13 @@
     }
   },
   {
-    "workflow": "Preventing a WhatsApp AI agent from replying after a human takes over",
+    "workflow": "Foundations Pathway certificate shows my username instead of my full name",
     "platform": "Forum",
-    "source_id": 333035,
-    "url": "https://community.n8n.io/t/preventing-a-whatsapp-ai-agent-from-replying-after-a-human-takes-over/333035",
+    "source_id": 334316,
+    "url": "https://community.n8n.io/t/foundations-pathway-certificate-shows-my-username-instead-of-my-full-name/334316",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 63,
+      "views": 26,
       "likes": 1,
       "replies": 0,
       "unique_contributors": 0,
@@ -308,83 +238,13 @@
     }
   },
   {
-    "workflow": "Publish a :3 Docker tag for stable n8n 3.x releases",
+    "workflow": "Best Warehouse Management Software Development Companies to Hire in 2027 in Saudi Arabia",
     "platform": "Forum",
-    "source_id": 334256,
-    "url": "https://community.n8n.io/t/publish-a-3-docker-tag-for-stable-n8n-3-x-releases/334256",
+    "source_id": 334511,
+    "url": "https://community.n8n.io/t/best-warehouse-management-software-development-companies-to-hire-in-2027-in-saudi-arabia/334511",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 0
-    }
-  },
-  {
-    "workflow": "Title: Google Calendar node executes both outputs when using Always Output Data and Continue (using error output)",
-    "platform": "Forum",
-    "source_id": 333266,
-    "url": "https://community.n8n.io/t/title-google-calendar-node-executes-both-outputs-when-using-always-output-data-and-continue-using-error-output/333266",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 83,
-      "likes": 4,
-      "replies": 2,
-      "unique_contributors": 0,
-      "engagement_score": 6
-    }
-  },
-  {
-    "workflow": "What was the last mistake your workflow made that you had to clean up?",
-    "platform": "Forum",
-    "source_id": 332680,
-    "url": "https://community.n8n.io/t/what-was-the-last-mistake-your-workflow-made-that-you-had-to-clean-up/332680",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 175,
-      "likes": 11,
-      "replies": 12,
-      "unique_contributors": 0,
-      "engagement_score": 23
-    }
-  },
-  {
-    "workflow": "MCP setNodeParameter reports success, creates a version, passes publish, and does not change the workflow",
-    "platform": "Forum",
-    "source_id": 333112,
-    "url": "https://community.n8n.io/t/mcp-setnodeparameter-reports-success-creates-a-version-passes-publish-and-does-not-change-the-workflow/333112",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 60,
-      "likes": 0,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 0
-    }
-  },
-  {
-    "workflow": "AI Agent Business: Monetization & WhatsApp Integration",
-    "platform": "Forum",
-    "source_id": 332810,
-    "url": "https://community.n8n.io/t/ai-agent-business-monetization-whatsapp-integration/332810",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 116,
-      "likes": 1,
-      "replies": 3,
-      "unique_contributors": 0,
-      "engagement_score": 4
-    }
-  },
-  {
-    "workflow": "Daily competitor price drops from Shopify stores into Slack",
-    "platform": "Forum",
-    "source_id": 334244,
-    "url": "https://community.n8n.io/t/daily-competitor-price-drops-from-shopify-stores-into-slack/334244",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 8,
+      "views": 11,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -398,35 +258,21 @@
     "url": "https://community.n8n.io/t/do-you-pin-your-models-or-let-them-get-swapped-for-you/331829",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 121,
+      "views": 153,
       "likes": 12,
-      "replies": 5,
+      "replies": 7,
       "unique_contributors": 0,
-      "engagement_score": 17
+      "engagement_score": 19
     }
   },
   {
-    "workflow": "Convert HTML to PDF",
+    "workflow": "MCP setNodeParameter reports success, creates a version, passes publish, and does not change the workflow",
     "platform": "Forum",
-    "source_id": 34815,
-    "url": "https://community.n8n.io/t/convert-html-to-pdf/34815",
+    "source_id": 333112,
+    "url": "https://community.n8n.io/t/mcp-setnodeparameter-reports-success-creates-a-version-passes-publish-and-does-not-change-the-workflow/333112",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 11364,
-      "likes": 17,
-      "replies": 3,
-      "unique_contributors": 0,
-      "engagement_score": 20
-    }
-  },
-  {
-    "workflow": "HIRING - AI Product Associate for Paid Ads Academy",
-    "platform": "Forum",
-    "source_id": 334241,
-    "url": "https://community.n8n.io/t/hiring-ai-product-associate-for-paid-ads-academy/334241",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 26,
+      "views": 80,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -434,27 +280,41 @@
     }
   },
   {
-    "workflow": "Google Safe Browsing flags self-hosted n8n during ChatGPT MCP OAuth connection",
+    "workflow": "How do you check that a changed webhook payload won't break the next step?",
     "platform": "Forum",
-    "source_id": 333104,
-    "url": "https://community.n8n.io/t/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oauth-connection/333104",
+    "source_id": 333504,
+    "url": "https://community.n8n.io/t/how-do-you-check-that-a-changed-webhook-payload-wont-break-the-next-step/333504",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 98,
-      "likes": 1,
-      "replies": 1,
+      "views": 126,
+      "likes": 2,
+      "replies": 5,
+      "unique_contributors": 0,
+      "engagement_score": 7
+    }
+  },
+  {
+    "workflow": "Our 2026, built together",
+    "platform": "Forum",
+    "source_id": 334478,
+    "url": "https://community.n8n.io/t/our-2026-built-together/334478",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 19,
+      "likes": 2,
+      "replies": 0,
       "unique_contributors": 0,
       "engagement_score": 2
     }
   },
   {
-    "workflow": "Fail-Safe Multilingual B2B RFQ Triage & Spec Lookup Pipeline (n8n + Dify + Canonical Docs)",
+    "workflow": "[New Community Node] GenMagic: images, video, speech, music and text from 450+ models with one API key",
     "platform": "Forum",
-    "source_id": 334238,
-    "url": "https://community.n8n.io/t/fail-safe-multilingual-b2b-rfq-triage-spec-lookup-pipeline-n8n-dify-canonical-docs/334238",
+    "source_id": 319912,
+    "url": "https://community.n8n.io/t/new-community-node-genmagic-images-video-speech-music-and-text-from-450-models-with-one-api-key/319912",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 4,
+      "views": 71,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -462,13 +322,13 @@
     }
   },
   {
-    "workflow": "Build an hourly attributed digest from three remote job feeds",
+    "workflow": "N8n 3.4.1 standalone Agents: Microsoft Foundry models fail with function tools and reasoning_effort",
     "platform": "Forum",
-    "source_id": 334232,
-    "url": "https://community.n8n.io/t/build-an-hourly-attributed-digest-from-three-remote-job-feeds/334232",
+    "source_id": 332674,
+    "url": "https://community.n8n.io/t/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-function-tools-and-reasoning-effort/332674",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 2,
+      "views": 82,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -476,13 +336,13 @@
     }
   },
   {
-    "workflow": "I want to build a multi agent AI workflow that scans all of our sitemaps and gives content strategy recommendations",
+    "workflow": "When a sign-in dies overnight: one alert, one all-clear, and a receipt of what it blocked",
     "platform": "Forum",
-    "source_id": 294978,
-    "url": "https://community.n8n.io/t/i-want-to-build-a-multi-agent-ai-workflow-that-scans-all-of-our-sitemaps-and-gives-content-strategy-recommendations/294978",
+    "source_id": 334471,
+    "url": "https://community.n8n.io/t/when-a-sign-in-dies-overnight-one-alert-one-all-clear-and-a-receipt-of-what-it-blocked/334471",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 177,
+      "views": 12,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -490,27 +350,41 @@
     }
   },
   {
-    "workflow": "Self-hosted 3.4.4 queue mode completely unresponsive — even /healthz returns nothing",
+    "workflow": "What do you use as the idempotency key for a write in n8n?",
     "platform": "Forum",
-    "source_id": 333841,
-    "url": "https://community.n8n.io/t/self-hosted-3-4-4-queue-mode-completely-unresponsive-even-healthz-returns-nothing/333841",
+    "source_id": 333419,
+    "url": "https://community.n8n.io/t/what-do-you-use-as-the-idempotency-key-for-a-write-in-n8n/333419",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 109,
-      "likes": 0,
-      "replies": 0,
+      "views": 172,
+      "likes": 11,
+      "replies": 10,
       "unique_contributors": 0,
-      "engagement_score": 0
+      "engagement_score": 21
     }
   },
   {
-    "workflow": "Question about my n8n Introduction to Agents (AI201) & Foundations badge ranking in Japan",
+    "workflow": "The 7-day Gmail OAuth expiry that quietly kills client automations",
     "platform": "Forum",
-    "source_id": 334223,
-    "url": "https://community.n8n.io/t/question-about-my-n8n-introduction-to-agents-ai201-foundations-badge-ranking-in-japan/334223",
+    "source_id": 334322,
+    "url": "https://community.n8n.io/t/the-7-day-gmail-oauth-expiry-that-quietly-kills-client-automations/334322",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 7,
+      "views": 41,
+      "likes": 0,
+      "replies": 1,
+      "unique_contributors": 0,
+      "engagement_score": 1
+    }
+  },
+  {
+    "workflow": "Unable to register for n8n Cloud – activation email not received",
+    "platform": "Forum",
+    "source_id": 334282,
+    "url": "https://community.n8n.io/t/unable-to-register-for-n8n-cloud-activation-email-not-received/334282",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 35,
       "likes": 1,
       "replies": 0,
       "unique_contributors": 0,
@@ -518,27 +392,13 @@
     }
   },
   {
-    "workflow": "Moving off Pipedream Workflows before 31 March 2027: what maps to what in n8n",
+    "workflow": "WhatsApp AI Agent – Repeated Messages and Human Handoff Problem",
     "platform": "Forum",
-    "source_id": 320920,
-    "url": "https://community.n8n.io/t/moving-off-pipedream-workflows-before-31-march-2027-what-maps-to-what-in-n8n/320920",
+    "source_id": 334278,
+    "url": "https://community.n8n.io/t/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem/334278",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 215,
-      "likes": 0,
-      "replies": 2,
-      "unique_contributors": 0,
-      "engagement_score": 2
-    }
-  },
-  {
-    "workflow": "AI error triage: likely cause, first fix and quiet repeats for all your workflows (free)",
-    "platform": "Forum",
-    "source_id": 334217,
-    "url": "https://community.n8n.io/t/ai-error-triage-likely-cause-first-fix-and-quiet-repeats-for-all-your-workflows-free/334217",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 4,
+      "views": 61,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -546,27 +406,111 @@
     }
   },
   {
-    "workflow": "Building a lightweight AI agent governance log with n8n",
+    "workflow": "Automated TikTok Shop US AI UGC Product Feed + 3-Asset Studio Shot Briefs (26 nodes, <=$0.25/run)",
     "platform": "Forum",
-    "source_id": 323013,
-    "url": "https://community.n8n.io/t/building-a-lightweight-ai-agent-governance-log-with-n8n/323013",
+    "source_id": 333933,
+    "url": "https://community.n8n.io/t/automated-tiktok-shop-us-ai-ugc-product-feed-3-asset-studio-shot-briefs-26-nodes-0-25-run/333933",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 325,
-      "likes": 1,
-      "replies": 2,
+      "views": 31,
+      "likes": 0,
+      "replies": 0,
       "unique_contributors": 0,
-      "engagement_score": 3
+      "engagement_score": 0
     }
   },
   {
-    "workflow": "Free client-side n8n Workflow Security, Retry & LLM Cost Auditor (0 server uploads)",
+    "workflow": "Gray overlay appearing in JavaScript Code nodes",
     "platform": "Forum",
-    "source_id": 334207,
-    "url": "https://community.n8n.io/t/free-client-side-n8n-workflow-security-retry-llm-cost-auditor-0-server-uploads/334207",
+    "source_id": 334280,
+    "url": "https://community.n8n.io/t/gray-overlay-appearing-in-javascript-code-nodes/334280",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 4,
+      "views": 49,
+      "likes": 0,
+      "replies": 1,
+      "unique_contributors": 0,
+      "engagement_score": 1
+    }
+  },
+  {
+    "workflow": "How do you track what exists where for each client, and spot quiet ones?",
+    "platform": "Forum",
+    "source_id": 334427,
+    "url": "https://community.n8n.io/t/how-do-you-track-what-exists-where-for-each-client-and-spot-quiet-ones/334427",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 72,
+      "likes": 0,
+      "replies": 5,
+      "unique_contributors": 0,
+      "engagement_score": 5
+    }
+  },
+  {
+    "workflow": "Would an external outcome monitoring tool actually be useful for n8n?",
+    "platform": "Forum",
+    "source_id": 333977,
+    "url": "https://community.n8n.io/t/would-an-external-outcome-monitoring-tool-actually-be-useful-for-n8n/333977",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 68,
+      "likes": 2,
+      "replies": 4,
+      "unique_contributors": 0,
+      "engagement_score": 6
+    }
+  },
+  {
+    "workflow": "Do you let n8n workflows pay invoices without someone clicking approve?",
+    "platform": "Forum",
+    "source_id": 327105,
+    "url": "https://community.n8n.io/t/do-you-let-n8n-workflows-pay-invoices-without-someone-clicking-approve/327105",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 320,
+      "likes": 13,
+      "replies": 16,
+      "unique_contributors": 0,
+      "engagement_score": 29
+    }
+  },
+  {
+    "workflow": "Choosing between Lovable and Emergent for a hobby app built around n8n",
+    "platform": "Forum",
+    "source_id": 334387,
+    "url": "https://community.n8n.io/t/choosing-between-lovable-and-emergent-for-a-hobby-app-built-around-n8n/334387",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 21,
+      "likes": 0,
+      "replies": 0,
+      "unique_contributors": 0,
+      "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "Sending from 10 free Gmail accounts + Sheets: 7-day OAuth expiry and spam/attachment limits?",
+    "platform": "Forum",
+    "source_id": 334313,
+    "url": "https://community.n8n.io/t/sending-from-10-free-gmail-accounts-sheets-7-day-oauth-expiry-and-spam-attachment-limits/334313",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 58,
+      "likes": 0,
+      "replies": 0,
+      "unique_contributors": 0,
+      "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "Estou com Problemas para Conectar MCP (Claude, Notion)",
+    "platform": "Forum",
+    "source_id": 334328,
+    "url": "https://community.n8n.io/t/estou-com-problemas-para-conectar-mcp-claude-notion/334328",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 53,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -580,35 +524,63 @@
     "url": "https://community.n8n.io/t/ai-email-assistant-with-a-human-approval-step-nothing-sends-until-i-approve-it/333098",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 40,
+      "views": 63,
       "likes": 0,
-      "replies": 1,
+      "replies": 3,
+      "unique_contributors": 0,
+      "engagement_score": 3
+    }
+  },
+  {
+    "workflow": "Would you let an AI agent modify your production n8n workflows without approval?",
+    "platform": "Forum",
+    "source_id": 329557,
+    "url": "https://community.n8n.io/t/would-you-let-an-ai-agent-modify-your-production-n8n-workflows-without-approval/329557",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 112,
+      "likes": 5,
+      "replies": 4,
+      "unique_contributors": 0,
+      "engagement_score": 9
+    }
+  },
+  {
+    "workflow": "How do you catch webhook triggers that never fired?",
+    "platform": "Forum",
+    "source_id": 334203,
+    "url": "https://community.n8n.io/t/how-do-you-catch-webhook-triggers-that-never-fired/334203",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 134,
+      "likes": 3,
+      "replies": 5,
+      "unique_contributors": 0,
+      "engagement_score": 8
+    }
+  },
+  {
+    "workflow": "Warsaw December 2026 Hackathon - Report 📸",
+    "platform": "Forum",
+    "source_id": 334439,
+    "url": "https://community.n8n.io/t/warsaw-december-2026-hackathon-report/334439",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 19,
+      "likes": 1,
+      "replies": 0,
       "unique_contributors": 0,
       "engagement_score": 1
     }
   },
   {
-    "workflow": "How to generate a unique Order ID, update orders in Google Sheets, and pass the ID to another workflow?",
+    "workflow": "Self-hosted 3.4.4 queue mode completely unresponsive — even /healthz returns nothing",
     "platform": "Forum",
-    "source_id": 331979,
-    "url": "https://community.n8n.io/t/how-to-generate-a-unique-order-id-update-orders-in-google-sheets-and-pass-the-id-to-another-workflow/331979",
+    "source_id": 333841,
+    "url": "https://community.n8n.io/t/self-hosted-3-4-4-queue-mode-completely-unresponsive-even-healthz-returns-nothing/333841",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 140,
-      "likes": 12,
-      "replies": 0,
-      "unique_contributors": 0,
-      "engagement_score": 12
-    }
-  },
-  {
-    "workflow": "AI Crash Simulator: see where an n8n workflow would create a duplicate order when an API fails",
-    "platform": "Forum",
-    "source_id": 334201,
-    "url": "https://community.n8n.io/t/ai-crash-simulator-see-where-an-n8n-workflow-would-create-a-duplicate-order-when-an-api-fails/334201",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 4,
+      "views": 133,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -622,35 +594,35 @@
     "url": "https://community.n8n.io/t/how-do-you-handle-human-approvals-for-ai-agent-workflows-in-n8n/311957",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 797,
-      "likes": 20,
-      "replies": 22,
+      "views": 840,
+      "likes": 21,
+      "replies": 25,
       "unique_contributors": 0,
-      "engagement_score": 42
+      "engagement_score": 46
     }
   },
   {
-    "workflow": "Best way to auto-post new blog articles from my website to a Facebook Page?",
+    "workflow": "Telegram node \"send and wait response\" should include thread_id and parse_mode",
     "platform": "Forum",
-    "source_id": 333640,
-    "url": "https://community.n8n.io/t/best-way-to-auto-post-new-blog-articles-from-my-website-to-a-facebook-page/333640",
+    "source_id": 161278,
+    "url": "https://community.n8n.io/t/telegram-node-send-and-wait-response-should-include-thread-id-and-parse-mode/161278",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 86,
-      "likes": 2,
-      "replies": 2,
+      "views": 163,
+      "likes": 1,
+      "replies": 0,
       "unique_contributors": 0,
-      "engagement_score": 4
+      "engagement_score": 1
     }
   },
   {
-    "workflow": "UK Companies House KYB & Officer Due Diligence -> Google Sheets (No GOV.UK API Key)",
+    "workflow": "Built a free Telegram self-care bot with n8n + Groq — adaptive daily tasks based on energy/mood",
     "platform": "Forum",
-    "source_id": 334198,
-    "url": "https://community.n8n.io/t/uk-companies-house-kyb-officer-due-diligence-google-sheets-no-gov-uk-api-key/334198",
+    "source_id": 310900,
+    "url": "https://community.n8n.io/t/built-a-free-telegram-self-care-bot-with-n8n-groq-adaptive-daily-tasks-based-on-energy-mood/310900",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 3,
+      "views": 94,
       "likes": 0,
       "replies": 0,
       "unique_contributors": 0,
@@ -658,45 +630,73 @@
     }
   },
   {
-    "workflow": "Do you let n8n workflows pay invoices without someone clicking approve?",
+    "workflow": "Concept research: offline n8n deployment readiness checker",
     "platform": "Forum",
-    "source_id": 327105,
-    "url": "https://community.n8n.io/t/do-you-let-n8n-workflows-pay-invoices-without-someone-clicking-approve/327105",
+    "source_id": 334174,
+    "url": "https://community.n8n.io/t/concept-research-offline-n8n-deployment-readiness-checker/334174",
     "country": "GLOBAL",
     "popularity_metrics": {
-      "views": 280,
-      "likes": 12,
-      "replies": 11,
-      "unique_contributors": 0,
-      "engagement_score": 23
-    }
-  },
-  {
-    "workflow": "Would you let your AI agent send emails to your customers without a human checking it first?",
-    "platform": "Forum",
-    "source_id": 313095,
-    "url": "https://community.n8n.io/t/would-you-let-your-ai-agent-send-emails-to-your-customers-without-a-human-checking-it-first/313095",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 662,
-      "likes": 7,
-      "replies": 29,
-      "unique_contributors": 0,
-      "engagement_score": 36
-    }
-  },
-  {
-    "workflow": "I listed everything my n8n AI agent can do without asking me. One node could email any address",
-    "platform": "Forum",
-    "source_id": 332658,
-    "url": "https://community.n8n.io/t/i-listed-everything-my-n8n-ai-agent-can-do-without-asking-me-one-node-could-email-any-address/332658",
-    "country": "GLOBAL",
-    "popularity_metrics": {
-      "views": 48,
+      "views": 21,
       "likes": 0,
-      "replies": 3,
+      "replies": 0,
       "unique_contributors": 0,
-      "engagement_score": 3
+      "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "How Can We Automate AI Search Visibility Tracking Using n8n and Alphioz?",
+    "platform": "Forum",
+    "source_id": 334156,
+    "url": "https://community.n8n.io/t/how-can-we-automate-ai-search-visibility-tracking-using-n8n-and-alphioz/334156",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 50,
+      "likes": 0,
+      "replies": 0,
+      "unique_contributors": 0,
+      "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "Building a lightweight AI agent governance log with n8n",
+    "platform": "Forum",
+    "source_id": 323013,
+    "url": "https://community.n8n.io/t/building-a-lightweight-ai-agent-governance-log-with-n8n/323013",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 364,
+      "likes": 1,
+      "replies": 5,
+      "unique_contributors": 0,
+      "engagement_score": 6
+    }
+  },
+  {
+    "workflow": "4 Technical Tricks for Building a Pure-HTTP Luma Event & Organizer Pipeline in n8n (Zero Browser)",
+    "platform": "Forum",
+    "source_id": 334397,
+    "url": "https://community.n8n.io/t/4-technical-tricks-for-building-a-pure-http-luma-event-organizer-pipeline-in-n8n-zero-browser/334397",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 18,
+      "likes": 0,
+      "replies": 0,
+      "unique_contributors": 0,
+      "engagement_score": 0
+    }
+  },
+  {
+    "workflow": "How to generate a unique Order ID, update orders in Google Sheets, and pass the ID to another workflow?",
+    "platform": "Forum",
+    "source_id": 331979,
+    "url": "https://community.n8n.io/t/how-to-generate-a-unique-order-id-update-orders-in-google-sheets-and-pass-the-id-to-another-workflow/331979",
+    "country": "GLOBAL",
+    "popularity_metrics": {
+      "views": 157,
+      "likes": 12,
+      "replies": 0,
+      "unique_contributors": 0,
+      "engagement_score": 12
     }
   }
 ]
