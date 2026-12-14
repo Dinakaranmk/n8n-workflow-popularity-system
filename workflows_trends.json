@@ -5,19 +5,19 @@
     "country": "US",
     "popularity_metrics": {
       "trend_values": [
-        16,
-        9,
+        10,
         7,
-        20,
         17,
-        17,
-        15,
         13,
-        6,
-        14
+        18,
+        15,
+        14,
+        13,
+        15,
+        9
       ],
       "start_value": 0,
-      "end_value": 14,
+      "end_value": 9,
       "trend_percentage_change": 0
     }
   },
@@ -27,112 +27,68 @@
     "country": "IN",
     "popularity_metrics": {
       "trend_values": [
-        29,
-        22,
-        18,
-        27,
-        26,
-        30,
         23,
-        21,
-        18,
-        17
-      ],
-      "start_value": 0,
-      "end_value": 17,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n automation",
-    "platform": "GoogleTrends",
-    "country": "US",
-    "popularity_metrics": {
-      "trend_values": [
-        11,
-        7,
-        0,
-        16,
-        10,
-        13,
-        14,
-        11,
-        10,
-        11
-      ],
-      "start_value": 0,
-      "end_value": 11,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n automation",
-    "platform": "GoogleTrends",
-    "country": "IN",
-    "popularity_metrics": {
-      "trend_values": [
-        34,
-        33,
-        37,
-        36,
-        44,
-        31,
-        38,
-        37,
-        32,
-        27
-      ],
-      "start_value": 0,
-      "end_value": 27,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n gmail",
-    "platform": "GoogleTrends",
-    "country": "US",
-    "popularity_metrics": {
-      "trend_values": [
-        71,
-        0,
-        0,
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_value": 0,
-      "end_value": 0,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n gmail",
-    "platform": "GoogleTrends",
-    "country": "IN",
-    "popularity_metrics": {
-      "trend_values": [
-        13,
         17,
-        15,
-        12,
-        13,
-        12,
-        10,
-        14,
-        15,
-        13
+        28,
+        26,
+        31,
+        23,
+        23,
+        23,
+        17,
+        30
       ],
       "start_value": 0,
-      "end_value": 13,
+      "end_value": 30,
       "trend_percentage_change": 0
     }
   },
   {
-    "workflow": "n8n webhook",
+    "workflow": "n8n automation",
+    "platform": "GoogleTrends",
+    "country": "US",
+    "popularity_metrics": {
+      "trend_values": [
+        7,
+        7,
+        17,
+        12,
+        13,
+        10,
+        12,
+        13,
+        12,
+        15
+      ],
+      "start_value": 0,
+      "end_value": 15,
+      "trend_percentage_change": 0
+    }
+  },
+  {
+    "workflow": "n8n automation",
+    "platform": "GoogleTrends",
+    "country": "IN",
+    "popularity_metrics": {
+      "trend_values": [
+        30,
+        34,
+        35,
+        40,
+        36,
+        39,
+        35,
+        34,
+        29,
+        25
+      ],
+      "start_value": 0,
+      "end_value": 25,
+      "trend_percentage_change": 0
+    }
+  },
+  {
+    "workflow": "n8n gmail",
     "platform": "GoogleTrends",
     "country": "US",
     "popularity_metrics": {
@@ -144,12 +100,34 @@
         0,
         0,
         0,
+        91,
         0,
-        0,
-        0
+        100
       ],
       "start_value": 0,
-      "end_value": 0,
+      "end_value": 100,
+      "trend_percentage_change": 0
+    }
+  },
+  {
+    "workflow": "n8n gmail",
+    "platform": "GoogleTrends",
+    "country": "IN",
+    "popularity_metrics": {
+      "trend_values": [
+        14,
+        13,
+        10,
+        11,
+        10,
+        9,
+        12,
+        10,
+        11,
+        7
+      ],
+      "start_value": 0,
+      "end_value": 7,
       "trend_percentage_change": 0
     }
   },
@@ -159,35 +137,13 @@
     "country": "IN",
     "popularity_metrics": {
       "trend_values": [
-        6,
-        0,
-        0,
-        0,
-        0,
-        0,
-        7,
-        0,
-        0,
-        0
-      ],
-      "start_value": 0,
-      "end_value": 0,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n slack",
-    "platform": "GoogleTrends",
-    "country": "US",
-    "popularity_metrics": {
-      "trend_values": [
         0,
         0,
         0,
         0,
         0,
         0,
-        100,
+        0,
         0,
         0,
         0
@@ -203,91 +159,25 @@
     "country": "IN",
     "popularity_metrics": {
       "trend_values": [
-        10,
+        12,
+        12,
+        9,
         14,
-        16,
-        12,
-        17,
-        16,
-        15,
-        15,
-        12,
-        10
+        11,
+        10,
+        11,
+        8,
+        10,
+        11
       ],
       "start_value": 0,
-      "end_value": 10,
+      "end_value": 11,
       "trend_percentage_change": 0
     }
   },
   {
     "workflow": "n8n airtable",
     "platform": "GoogleTrends",
-    "country": "IN",
-    "popularity_metrics": {
-      "trend_values": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_value": 0,
-      "end_value": 0,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n integration",
-    "platform": "GoogleTrends",
-    "country": "US",
-    "popularity_metrics": {
-      "trend_values": [
-        0,
-        0,
-        0,
-        6,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_value": 0,
-      "end_value": 0,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n integration",
-    "platform": "GoogleTrends",
-    "country": "IN",
-    "popularity_metrics": {
-      "trend_values": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_value": 0,
-      "end_value": 0,
-      "trend_percentage_change": 0
-    }
-  },
-  {
-    "workflow": "n8n tutorial",
-    "platform": "GoogleTrends",
     "country": "US",
     "popularity_metrics": {
       "trend_values": [
@@ -300,28 +190,6 @@
         0,
         0,
         0,
-        0
-      ],
-      "start_value": 100,
-      "end_value": 0,
-      "trend_percentage_change": -100.0
-    }
-  },
-  {
-    "workflow": "n8n tutorial",
-    "platform": "GoogleTrends",
-    "country": "IN",
-    "popularity_metrics": {
-      "trend_values": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        7,
         0
       ],
       "start_value": 0,
