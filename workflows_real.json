@@ -6,11 +6,11 @@
     "url": "https://www.youtube.com/watch?v=_Wf0NikMyAA",
     "country": "US",
     "popularity_metrics": {
-      "views": 439166,
-      "likes": 6932,
+      "views": 440281,
+      "likes": 6938,
       "comments": 85,
-      "like_to_view_ratio": 0.015784,
-      "comment_to_view_ratio": 0.000194
+      "like_to_view_ratio": 0.015758,
+      "comment_to_view_ratio": 0.000193
     }
   },
   {
@@ -20,11 +20,11 @@
     "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
     "country": "US",
     "popularity_metrics": {
-      "views": 906436,
-      "likes": 17276,
+      "views": 907379,
+      "likes": 17286,
       "comments": 596,
-      "like_to_view_ratio": 0.019059,
-      "comment_to_view_ratio": 0.000658
+      "like_to_view_ratio": 0.01905,
+      "comment_to_view_ratio": 0.000657
     }
   },
   {
@@ -34,11 +34,11 @@
     "url": "https://www.youtube.com/watch?v=dZrP2X4zCGk",
     "country": "US",
     "popularity_metrics": {
-      "views": 7538,
+      "views": 7551,
       "likes": 100,
       "comments": 10,
-      "like_to_view_ratio": 0.013266,
-      "comment_to_view_ratio": 0.001327
+      "like_to_view_ratio": 0.013243,
+      "comment_to_view_ratio": 0.001324
     }
   },
   {
@@ -48,10 +48,10 @@
     "url": "https://www.youtube.com/watch?v=4cQWJViybAQ",
     "country": "US",
     "popularity_metrics": {
-      "views": 1049426,
-      "likes": 11042,
+      "views": 1049615,
+      "likes": 11041,
       "comments": 266,
-      "like_to_view_ratio": 0.010522,
+      "like_to_view_ratio": 0.010519,
       "comment_to_view_ratio": 0.000253
     }
   },
@@ -62,25 +62,11 @@
     "url": "https://www.youtube.com/watch?v=GBLKHPxokWw",
     "country": "US",
     "popularity_metrics": {
-      "views": 108852,
-      "likes": 2160,
+      "views": 109073,
+      "likes": 2163,
       "comments": 61,
-      "like_to_view_ratio": 0.019843,
-      "comment_to_view_ratio": 0.00056
-    }
-  },
-  {
-    "workflow": "AI Agent Extracts Text From Images in n8n",
-    "platform": "YouTube",
-    "source_id": "XXmAQYCHucw",
-    "url": "https://www.youtube.com/watch?v=XXmAQYCHucw",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 94707,
-      "likes": 1594,
-      "comments": 22,
-      "like_to_view_ratio": 0.016831,
-      "comment_to_view_ratio": 0.000232
+      "like_to_view_ratio": 0.019831,
+      "comment_to_view_ratio": 0.000559
     }
   },
   {
@@ -90,25 +76,25 @@
     "url": "https://www.youtube.com/watch?v=ofC4OeNjDx8",
     "country": "US",
     "popularity_metrics": {
-      "views": 338098,
-      "likes": 5832,
+      "views": 338439,
+      "likes": 5836,
       "comments": 635,
-      "like_to_view_ratio": 0.017249,
-      "comment_to_view_ratio": 0.001878
+      "like_to_view_ratio": 0.017244,
+      "comment_to_view_ratio": 0.001876
     }
   },
   {
-    "workflow": "Master 80% of n8n by Learning Just These 17 Nodes",
+    "workflow": "AI Agent Extracts Text From Images in n8n",
     "platform": "YouTube",
-    "source_id": "tf1mnCVWJkQ",
-    "url": "https://www.youtube.com/watch?v=tf1mnCVWJkQ",
+    "source_id": "XXmAQYCHucw",
+    "url": "https://www.youtube.com/watch?v=XXmAQYCHucw",
     "country": "US",
     "popularity_metrics": {
-      "views": 332578,
-      "likes": 9107,
-      "comments": 297,
-      "like_to_view_ratio": 0.027383,
-      "comment_to_view_ratio": 0.000893
+      "views": 94728,
+      "likes": 1594,
+      "comments": 22,
+      "like_to_view_ratio": 0.016827,
+      "comment_to_view_ratio": 0.000232
     }
   },
   {
@@ -118,11 +104,39 @@
     "url": "https://www.youtube.com/watch?v=xl7Y49yLPDs",
     "country": "US",
     "popularity_metrics": {
-      "views": 78417,
+      "views": 78823,
       "likes": 0,
       "comments": 12,
       "like_to_view_ratio": 0.0,
-      "comment_to_view_ratio": 0.000153
+      "comment_to_view_ratio": 0.000152
+    }
+  },
+  {
+    "workflow": "Master 80% of n8n by Learning Just These 17 Nodes",
+    "platform": "YouTube",
+    "source_id": "tf1mnCVWJkQ",
+    "url": "https://www.youtube.com/watch?v=tf1mnCVWJkQ",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 332833,
+      "likes": 9109,
+      "comments": 297,
+      "like_to_view_ratio": 0.027368,
+      "comment_to_view_ratio": 0.000892
+    }
+  },
+  {
+    "workflow": "n8n Tutorial Tagalog for Beginners | Start AI Automation NOW!",
+    "platform": "YouTube",
+    "source_id": "gXUIw1nvlsk",
+    "url": "https://www.youtube.com/watch?v=gXUIw1nvlsk",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 152486,
+      "likes": 2886,
+      "comments": 1039,
+      "like_to_view_ratio": 0.018926,
+      "comment_to_view_ratio": 0.006814
     }
   },
   {
@@ -132,10 +146,10 @@
     "url": "https://www.youtube.com/watch?v=niHtZBNaJ58",
     "country": "US",
     "popularity_metrics": {
-      "views": 439342,
-      "likes": 17637,
+      "views": 439577,
+      "likes": 17640,
       "comments": 139,
-      "like_to_view_ratio": 0.040144,
+      "like_to_view_ratio": 0.040129,
       "comment_to_view_ratio": 0.000316
     }
   },
@@ -146,39 +160,11 @@
     "url": "https://www.youtube.com/watch?v=7hafgtL3UJ0",
     "country": "US",
     "popularity_metrics": {
-      "views": 4387,
+      "views": 4405,
       "likes": 133,
       "comments": 36,
-      "like_to_view_ratio": 0.030317,
-      "comment_to_view_ratio": 0.008206
-    }
-  },
-  {
-    "workflow": "How to build n8n AI automation | what is Workflow automation",
-    "platform": "YouTube",
-    "source_id": "H5_WJxa74uE",
-    "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 4930,
-      "likes": 23,
-      "comments": 3,
-      "like_to_view_ratio": 0.004665,
-      "comment_to_view_ratio": 0.000609
-    }
-  },
-  {
-    "workflow": "n8n Tutorial Tagalog for Beginners | Start AI Automation NOW!",
-    "platform": "YouTube",
-    "source_id": "gXUIw1nvlsk",
-    "url": "https://www.youtube.com/watch?v=gXUIw1nvlsk",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 152409,
-      "likes": 2886,
-      "comments": 1039,
-      "like_to_view_ratio": 0.018936,
-      "comment_to_view_ratio": 0.006817
+      "like_to_view_ratio": 0.030193,
+      "comment_to_view_ratio": 0.008173
     }
   },
   {
@@ -188,53 +174,11 @@
     "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
     "country": "US",
     "popularity_metrics": {
-      "views": 1442555,
-      "likes": 11984,
+      "views": 1444979,
+      "likes": 11996,
       "comments": 244,
-      "like_to_view_ratio": 0.008307,
+      "like_to_view_ratio": 0.008302,
       "comment_to_view_ratio": 0.000169
-    }
-  },
-  {
-    "workflow": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
-    "platform": "YouTube",
-    "source_id": "xhvt1cfPS68",
-    "url": "https://www.youtube.com/watch?v=xhvt1cfPS68",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 9531,
-      "likes": 155,
-      "comments": 14,
-      "like_to_view_ratio": 0.016263,
-      "comment_to_view_ratio": 0.001469
-    }
-  },
-  {
-    "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
-    "platform": "YouTube",
-    "source_id": "MkFJX2wHFTE",
-    "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 118808,
-      "likes": 2059,
-      "comments": 81,
-      "like_to_view_ratio": 0.01733,
-      "comment_to_view_ratio": 0.000682
-    }
-  },
-  {
-    "workflow": "Tutorial de n8n para Principiantes 2026: Crea Agentes de IA Paso a Paso",
-    "platform": "YouTube",
-    "source_id": "AJfd-eVf5eU",
-    "url": "https://www.youtube.com/watch?v=AJfd-eVf5eU",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 285246,
-      "likes": 6192,
-      "comments": 97,
-      "like_to_view_ratio": 0.021708,
-      "comment_to_view_ratio": 0.00034
     }
   },
   {
@@ -244,53 +188,67 @@
     "url": "https://www.youtube.com/watch?v=s96JeuuwLzc",
     "country": "US",
     "popularity_metrics": {
-      "views": 731370,
-      "likes": 18450,
+      "views": 731720,
+      "likes": 18453,
       "comments": 1567,
-      "like_to_view_ratio": 0.025227,
-      "comment_to_view_ratio": 0.002143
+      "like_to_view_ratio": 0.025219,
+      "comment_to_view_ratio": 0.002142
     }
   },
   {
-    "workflow": "10 n8n Workflows to Automate Your Entire Business!",
+    "workflow": "How to build n8n AI automation | what is Workflow automation",
     "platform": "YouTube",
-    "source_id": "PhVTDydFGo0",
-    "url": "https://www.youtube.com/watch?v=PhVTDydFGo0",
+    "source_id": "H5_WJxa74uE",
+    "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
     "country": "US",
     "popularity_metrics": {
-      "views": 34224,
-      "likes": 429,
-      "comments": 214,
-      "like_to_view_ratio": 0.012535,
-      "comment_to_view_ratio": 0.006253
+      "views": 4979,
+      "likes": 23,
+      "comments": 3,
+      "like_to_view_ratio": 0.004619,
+      "comment_to_view_ratio": 0.000603
     }
   },
   {
-    "workflow": "I asked n8n's founder, \"is n8n dead?\"",
+    "workflow": "Tutorial de n8n para Principiantes 2026: Crea Agentes de IA Paso a Paso",
     "platform": "YouTube",
-    "source_id": "jyZYSjX7jq4",
-    "url": "https://www.youtube.com/watch?v=jyZYSjX7jq4",
+    "source_id": "AJfd-eVf5eU",
+    "url": "https://www.youtube.com/watch?v=AJfd-eVf5eU",
     "country": "US",
     "popularity_metrics": {
-      "views": 15690,
-      "likes": 143,
-      "comments": 8,
-      "like_to_view_ratio": 0.009114,
-      "comment_to_view_ratio": 0.00051
+      "views": 285711,
+      "likes": 6193,
+      "comments": 97,
+      "like_to_view_ratio": 0.021676,
+      "comment_to_view_ratio": 0.00034
     }
   },
   {
-    "workflow": "Build your first workflow",
+    "workflow": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
     "platform": "YouTube",
-    "source_id": "0BzaIm7Fwyo",
-    "url": "https://www.youtube.com/watch?v=0BzaIm7Fwyo",
+    "source_id": "xhvt1cfPS68",
+    "url": "https://www.youtube.com/watch?v=xhvt1cfPS68",
     "country": "US",
     "popularity_metrics": {
-      "views": 17829,
-      "likes": 175,
-      "comments": 20,
-      "like_to_view_ratio": 0.009815,
-      "comment_to_view_ratio": 0.001122
+      "views": 9605,
+      "likes": 156,
+      "comments": 14,
+      "like_to_view_ratio": 0.016242,
+      "comment_to_view_ratio": 0.001458
+    }
+  },
+  {
+    "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
+    "platform": "YouTube",
+    "source_id": "MkFJX2wHFTE",
+    "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 119808,
+      "likes": 2063,
+      "comments": 81,
+      "like_to_view_ratio": 0.017219,
+      "comment_to_view_ratio": 0.000676
     }
   },
   {
@@ -300,39 +258,53 @@
     "url": "https://www.youtube.com/watch?v=vcvRVlc_VFg",
     "country": "US",
     "popularity_metrics": {
-      "views": 1710672,
-      "likes": 39187,
+      "views": 1711533,
+      "likes": 39198,
       "comments": 917,
-      "like_to_view_ratio": 0.022907,
+      "like_to_view_ratio": 0.022902,
       "comment_to_view_ratio": 0.000536
     }
   },
   {
-    "workflow": "Build N8N Automations 10x Faster with Claude + MCP  #automations #claude #n8n #mcp",
+    "workflow": "10 n8n Workflows to Automate Your Entire Business!",
     "platform": "YouTube",
-    "source_id": "WBKbxIwhUa0",
-    "url": "https://www.youtube.com/watch?v=WBKbxIwhUa0",
+    "source_id": "PhVTDydFGo0",
+    "url": "https://www.youtube.com/watch?v=PhVTDydFGo0",
     "country": "US",
     "popularity_metrics": {
-      "views": 89503,
-      "likes": 1920,
-      "comments": 436,
-      "like_to_view_ratio": 0.021452,
-      "comment_to_view_ratio": 0.004871
+      "views": 34254,
+      "likes": 430,
+      "comments": 214,
+      "like_to_view_ratio": 0.012553,
+      "comment_to_view_ratio": 0.006247
     }
   },
   {
-    "workflow": "n8n Quick Start Tutorial: Build Your First AI Agent [2026]",
+    "workflow": "I asked n8n's founder, \"is n8n dead?\"",
     "platform": "YouTube",
-    "source_id": "GuaKeDS6UKU",
-    "url": "https://www.youtube.com/watch?v=GuaKeDS6UKU",
+    "source_id": "jyZYSjX7jq4",
+    "url": "https://www.youtube.com/watch?v=jyZYSjX7jq4",
     "country": "US",
     "popularity_metrics": {
-      "views": 568717,
-      "likes": 4562,
-      "comments": 136,
-      "like_to_view_ratio": 0.008022,
-      "comment_to_view_ratio": 0.000239
+      "views": 16037,
+      "likes": 143,
+      "comments": 8,
+      "like_to_view_ratio": 0.008917,
+      "comment_to_view_ratio": 0.000499
+    }
+  },
+  {
+    "workflow": "Introducción a N8N, automatiza tus flujos de trabajo",
+    "platform": "YouTube",
+    "source_id": "yP0PM-fpnXo",
+    "url": "https://www.youtube.com/watch?v=yP0PM-fpnXo",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 215123,
+      "likes": 12585,
+      "comments": 321,
+      "like_to_view_ratio": 0.058501,
+      "comment_to_view_ratio": 0.001492
     }
   },
   {
@@ -342,11 +314,39 @@
     "url": "https://www.youtube.com/watch?v=gEElEzKazYA",
     "country": "US",
     "popularity_metrics": {
-      "views": 1331161,
-      "likes": 36297,
+      "views": 1332615,
+      "likes": 36318,
       "comments": 526,
-      "like_to_view_ratio": 0.027267,
+      "like_to_view_ratio": 0.027253,
       "comment_to_view_ratio": 0.000395
+    }
+  },
+  {
+    "workflow": "Build your first workflow",
+    "platform": "YouTube",
+    "source_id": "0BzaIm7Fwyo",
+    "url": "https://www.youtube.com/watch?v=0BzaIm7Fwyo",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 17966,
+      "likes": 177,
+      "comments": 20,
+      "like_to_view_ratio": 0.009852,
+      "comment_to_view_ratio": 0.001113
+    }
+  },
+  {
+    "workflow": "Build N8N Automations 10x Faster with Claude + MCP  #automations #claude #n8n #mcp",
+    "platform": "YouTube",
+    "source_id": "WBKbxIwhUa0",
+    "url": "https://www.youtube.com/watch?v=WBKbxIwhUa0",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 89582,
+      "likes": 1921,
+      "comments": 436,
+      "like_to_view_ratio": 0.021444,
+      "comment_to_view_ratio": 0.004867
     }
   },
   {
@@ -356,10 +356,10 @@
     "url": "https://www.youtube.com/watch?v=tSM8NYUKXP4",
     "country": "US",
     "popularity_metrics": {
-      "views": 28861,
+      "views": 28885,
       "likes": 191,
       "comments": 19,
-      "like_to_view_ratio": 0.006618,
+      "like_to_view_ratio": 0.006612,
       "comment_to_view_ratio": 0.000658
     }
   },
@@ -370,11 +370,11 @@
     "url": "https://www.youtube.com/watch?v=iSpeQ2XUXmM",
     "country": "US",
     "popularity_metrics": {
-      "views": 7467,
+      "views": 7480,
       "likes": 215,
       "comments": 5,
-      "like_to_view_ratio": 0.028793,
-      "comment_to_view_ratio": 0.00067
+      "like_to_view_ratio": 0.028743,
+      "comment_to_view_ratio": 0.000668
     }
   },
   {
@@ -398,39 +398,11 @@
     "url": "https://www.youtube.com/watch?v=l0SiFihbetA",
     "country": "US",
     "popularity_metrics": {
-      "views": 85844,
+      "views": 85855,
       "likes": 1237,
       "comments": 91,
-      "like_to_view_ratio": 0.01441,
+      "like_to_view_ratio": 0.014408,
       "comment_to_view_ratio": 0.00106
-    }
-  },
-  {
-    "workflow": "Build an AI Email Assistant in n8n | Gmail Automation Walkthrough",
-    "platform": "YouTube",
-    "source_id": "fNBHxZtNPiY",
-    "url": "https://www.youtube.com/watch?v=fNBHxZtNPiY",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 11390,
-      "likes": 162,
-      "comments": 34,
-      "like_to_view_ratio": 0.014223,
-      "comment_to_view_ratio": 0.002985
-    }
-  },
-  {
-    "workflow": "Set up Google Credentials in n8n in 5 minutes (2025)",
-    "platform": "YouTube",
-    "source_id": "3Ai1EPznlAc",
-    "url": "https://www.youtube.com/watch?v=3Ai1EPznlAc",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 266570,
-      "likes": 4652,
-      "comments": 304,
-      "like_to_view_ratio": 0.017451,
-      "comment_to_view_ratio": 0.00114
     }
   },
   {
@@ -440,11 +412,39 @@
     "url": "https://www.youtube.com/watch?v=fmJj5NF1zpA",
     "country": "US",
     "popularity_metrics": {
-      "views": 4151,
+      "views": 4157,
       "likes": 55,
       "comments": 1,
-      "like_to_view_ratio": 0.01325,
+      "like_to_view_ratio": 0.013231,
       "comment_to_view_ratio": 0.000241
+    }
+  },
+  {
+    "workflow": "Build an AI Email Assistant in n8n | Gmail Automation Walkthrough",
+    "platform": "YouTube",
+    "source_id": "fNBHxZtNPiY",
+    "url": "https://www.youtube.com/watch?v=fNBHxZtNPiY",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 11393,
+      "likes": 162,
+      "comments": 34,
+      "like_to_view_ratio": 0.014219,
+      "comment_to_view_ratio": 0.002984
+    }
+  },
+  {
+    "workflow": "Set up Google Credentials in n8n in 5 minutes (2025)",
+    "platform": "YouTube",
+    "source_id": "3Ai1EPznlAc",
+    "url": "https://www.youtube.com/watch?v=3Ai1EPznlAc",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 266591,
+      "likes": 4651,
+      "comments": 304,
+      "like_to_view_ratio": 0.017446,
+      "comment_to_view_ratio": 0.00114
     }
   },
   {
@@ -454,10 +454,10 @@
     "url": "https://www.youtube.com/watch?v=gXaZRbW4AfU",
     "country": "US",
     "popularity_metrics": {
-      "views": 1248,
+      "views": 1249,
       "likes": 13,
       "comments": 0,
-      "like_to_view_ratio": 0.010417,
+      "like_to_view_ratio": 0.010408,
       "comment_to_view_ratio": 0.0
     }
   },
@@ -468,11 +468,11 @@
     "url": "https://www.youtube.com/watch?v=suPwuw1gJNU",
     "country": "US",
     "popularity_metrics": {
-      "views": 739,
+      "views": 740,
       "likes": 0,
       "comments": 1,
       "like_to_view_ratio": 0.0,
-      "comment_to_view_ratio": 0.001353
+      "comment_to_view_ratio": 0.001351
     }
   },
   {
@@ -482,39 +482,11 @@
     "url": "https://www.youtube.com/watch?v=0GX7xEeRPIo",
     "country": "US",
     "popularity_metrics": {
-      "views": 10565,
+      "views": 10568,
       "likes": 252,
       "comments": 20,
-      "like_to_view_ratio": 0.023852,
+      "like_to_view_ratio": 0.023846,
       "comment_to_view_ratio": 0.001893
-    }
-  },
-  {
-    "workflow": "Automatiza tu Gmail con n8n | Clasifica correos automáticamente",
-    "platform": "YouTube",
-    "source_id": "xddoVdTjRTU",
-    "url": "https://www.youtube.com/watch?v=xddoVdTjRTU",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 18642,
-      "likes": 711,
-      "comments": 51,
-      "like_to_view_ratio": 0.03814,
-      "comment_to_view_ratio": 0.002736
-    }
-  },
-  {
-    "workflow": "Build an AI Agent That Reads & Replies to Gmail (No Code)",
-    "platform": "YouTube",
-    "source_id": "ZcP4BwY9rHw",
-    "url": "https://www.youtube.com/watch?v=ZcP4BwY9rHw",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 210506,
-      "likes": 1484,
-      "comments": 27,
-      "like_to_view_ratio": 0.00705,
-      "comment_to_view_ratio": 0.000128
     }
   },
   {
@@ -524,11 +496,25 @@
     "url": "https://www.youtube.com/watch?v=IRGXJXhLa_s",
     "country": "US",
     "popularity_metrics": {
-      "views": 7433,
+      "views": 7439,
       "likes": 101,
       "comments": 11,
-      "like_to_view_ratio": 0.013588,
-      "comment_to_view_ratio": 0.00148
+      "like_to_view_ratio": 0.013577,
+      "comment_to_view_ratio": 0.001479
+    }
+  },
+  {
+    "workflow": "Automatiza tu Gmail con n8n | Clasifica correos automáticamente",
+    "platform": "YouTube",
+    "source_id": "xddoVdTjRTU",
+    "url": "https://www.youtube.com/watch?v=xddoVdTjRTU",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 18649,
+      "likes": 711,
+      "comments": 51,
+      "like_to_view_ratio": 0.038125,
+      "comment_to_view_ratio": 0.002735
     }
   },
   {
@@ -546,17 +532,17 @@
     }
   },
   {
-    "workflow": "How I Built an AI Agent to Automate my Emails in n8n (Step by Step, No Code)",
+    "workflow": "Build an AI Agent That Reads & Replies to Gmail (No Code)",
     "platform": "YouTube",
-    "source_id": "KIJHRq_Tg6o",
-    "url": "https://www.youtube.com/watch?v=KIJHRq_Tg6o",
+    "source_id": "ZcP4BwY9rHw",
+    "url": "https://www.youtube.com/watch?v=ZcP4BwY9rHw",
     "country": "US",
     "popularity_metrics": {
-      "views": 138238,
-      "likes": 2125,
-      "comments": 92,
-      "like_to_view_ratio": 0.015372,
-      "comment_to_view_ratio": 0.000666
+      "views": 210701,
+      "likes": 1486,
+      "comments": 27,
+      "like_to_view_ratio": 0.007053,
+      "comment_to_view_ratio": 0.000128
     }
   },
   {
@@ -566,7 +552,7 @@
     "url": "https://www.youtube.com/watch?v=kPW7PEQfTn4",
     "country": "US",
     "popularity_metrics": {
-      "views": 265,
+      "views": 269,
       "likes": 0,
       "comments": 0,
       "like_to_view_ratio": 0.0,
@@ -580,11 +566,11 @@
     "url": "https://www.youtube.com/watch?v=yu8JU-hAs0w",
     "country": "US",
     "popularity_metrics": {
-      "views": 5810,
+      "views": 5817,
       "likes": 115,
       "comments": 18,
-      "like_to_view_ratio": 0.019793,
-      "comment_to_view_ratio": 0.003098
+      "like_to_view_ratio": 0.01977,
+      "comment_to_view_ratio": 0.003094
     }
   },
   {
@@ -594,11 +580,25 @@
     "url": "https://www.youtube.com/watch?v=hxvvl9g7_Zg",
     "country": "US",
     "popularity_metrics": {
-      "views": 32526,
-      "likes": 1117,
+      "views": 32527,
+      "likes": 1116,
       "comments": 28,
-      "like_to_view_ratio": 0.034342,
+      "like_to_view_ratio": 0.03431,
       "comment_to_view_ratio": 0.000861
+    }
+  },
+  {
+    "workflow": "How I Built an AI Agent to Automate my Emails in n8n (Step by Step, No Code)",
+    "platform": "YouTube",
+    "source_id": "KIJHRq_Tg6o",
+    "url": "https://www.youtube.com/watch?v=KIJHRq_Tg6o",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 138305,
+      "likes": 2126,
+      "comments": 92,
+      "like_to_view_ratio": 0.015372,
+      "comment_to_view_ratio": 0.000665
     }
   },
   {
@@ -608,11 +608,11 @@
     "url": "https://www.youtube.com/watch?v=lXNIteL16Z0",
     "country": "US",
     "popularity_metrics": {
-      "views": 39466,
-      "likes": 1258,
+      "views": 39480,
+      "likes": 1259,
       "comments": 146,
-      "like_to_view_ratio": 0.031876,
-      "comment_to_view_ratio": 0.003699
+      "like_to_view_ratio": 0.03189,
+      "comment_to_view_ratio": 0.003698
     }
   },
   {
@@ -644,20 +644,6 @@
     }
   },
   {
-    "workflow": "How To Connect Gmail To N8N (Automation Setup)",
-    "platform": "YouTube",
-    "source_id": "yWU2s3ZfQno",
-    "url": "https://www.youtube.com/watch?v=yWU2s3ZfQno",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 1782,
-      "likes": 8,
-      "comments": 1,
-      "like_to_view_ratio": 0.004489,
-      "comment_to_view_ratio": 0.000561
-    }
-  },
-  {
     "workflow": "Comment automatiser Gmail avec N8N en 2025 sans code (Tutoriel complet)",
     "platform": "YouTube",
     "source_id": "mNMnJU_9quU",
@@ -672,31 +658,45 @@
     }
   },
   {
+    "workflow": "How To Connect Gmail To N8N (Automation Setup)",
+    "platform": "YouTube",
+    "source_id": "yWU2s3ZfQno",
+    "url": "https://www.youtube.com/watch?v=yWU2s3ZfQno",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 1782,
+      "likes": 8,
+      "comments": 1,
+      "like_to_view_ratio": 0.004489,
+      "comment_to_view_ratio": 0.000561
+    }
+  },
+  {
+    "workflow": "From Zero to Inbox Agent (Full Beginner's Course, No-Code)",
+    "platform": "YouTube",
+    "source_id": "HN0oWxbF2bM",
+    "url": "https://www.youtube.com/watch?v=HN0oWxbF2bM",
+    "country": "US",
+    "popularity_metrics": {
+      "views": 74630,
+      "likes": 1517,
+      "comments": 68,
+      "like_to_view_ratio": 0.020327,
+      "comment_to_view_ratio": 0.000911
+    }
+  },
+  {
     "workflow": "Automatise ta boite mail de ZÉRO avec N8N (Guide Débutant)",
     "platform": "YouTube",
     "source_id": "VgITvqCFsTQ",
     "url": "https://www.youtube.com/watch?v=VgITvqCFsTQ",
     "country": "US",
     "popularity_metrics": {
-      "views": 11435,
+      "views": 11442,
       "likes": 334,
       "comments": 42,
-      "like_to_view_ratio": 0.029209,
-      "comment_to_view_ratio": 0.003673
-    }
-  },
-  {
-    "workflow": "How to Automate Gmail Replies with n8n AI Agent",
-    "platform": "YouTube",
-    "source_id": "GSO2B8Tpu3A",
-    "url": "https://www.youtube.com/watch?v=GSO2B8Tpu3A",
-    "country": "US",
-    "popularity_metrics": {
-      "views": 7685,
-      "likes": 57,
-      "comments": 3,
-      "like_to_view_ratio": 0.007417,
-      "comment_to_view_ratio": 0.00039
+      "like_to_view_ratio": 0.029191,
+      "comment_to_view_ratio": 0.003671
     }
   }
 ]
